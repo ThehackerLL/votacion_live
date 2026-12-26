@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encuesta Presidencial TikTok</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+  <div class="title">ENCUESTA PRESIDENCIAL PERÚ 2026</div>
+  <div class="subtitle">COMENTA TU CANDIDATO PARA ENTRAR</div>
+
+  <div class="grid" id="grid">
+    {% for c in ranking %}
+    <div class="candidate" id="cand-{{ c.nombre | replace(' ', '_') }}" style="--color: {{ c.color }}">
+      <div class="posicion">{{ loop.index }}</div>
+      <img class="photo" src="/static/{{ c.imagen }}" onerror="this.src='/static/avatar.png'">
+      <div class="info">
+        <div class="votes" id="votos-{{ c.nombre | replace(' ', '_') }}">{{ c.votos }}</div>
+        <div class="name">{{ c.nombre }}</div>
+      </div>
+      <div class="last-vote" id="anim-{{ c.nombre | replace(' ', '_') }}" style="display:none">
+        <img src="/static/avatar.png">
+        +1 VOTO
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="footer">TU VOTO VALE SOLO UNA VEZ AL PRIMER COMENTARIO ✓</div>
+
+  <script src="https://cdn.socket.io/4.6.0/socket.io.min.js"></script>
+  <script src="/static/votos.js"></script>
+
+</body>
+
+</html>

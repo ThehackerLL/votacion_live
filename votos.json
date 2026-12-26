@@ -1,0 +1,111 @@
+{
+  "keiko": {"nombre": "KEIKO FUJIMORI", "votos": 0, "color": "#ff8c00", "imagen": "fotos/Keiko.png"},
+  "keiko fujimori": {"nombre": "KEIKO FUJIMORI", "votos": 0, "color": "#ff8c00", "imagen": "fotos/Keiko.png"},
+
+  "acuna": {"nombre": "CÉSAR ACUÑA", "votos": 0, "color": "#ffd700", "imagen": "fotos/acuna.png"},
+  "cesar acuna": {"nombre": "CÉSAR ACUÑA", "votos": 0, "color": "#ffd700", "imagen": "fotos/acuna.png"},
+
+  "nieto": {"nombre": "JORGE NIETO", "votos": 0, "color": "#f5a623", "imagen": "fotos/nieto.png"},
+  "jorge nieto": {"nombre": "JORGE NIETO", "votos": 0, "color": "#f5a623", "imagen": "fotos/nieto.png"},
+
+  "rosario": {"nombre": "ROSARIO FERNÁNDEZ", "votos": 0, "color": "#ff69b4", "imagen": "fotos/rosario.png"},
+  "rosario fernandez": {"nombre": "ROSARIO FERNÁNDEZ", "votos": 0, "color": "#ff69b4", "imagen": "fotos/rosario.png"},
+
+  "caller": {"nombre": "HERBERT CALLER", "votos": 0, "color": "#00bfff", "imagen": "fotos/caller.png"},
+  "herbert caller": {"nombre": "HERBERT CALLER", "votos": 0, "color": "#00bfff", "imagen": "fotos/caller.png"},
+
+  "lopez chau": {"nombre": "ALFONSO LÓPEZ CHAU", "votos": 0, "color": "#b86cff", "imagen": "fotos/lopez_chau.png"},
+  "alfonso lopez chau": {"nombre": "ALFONSO LÓPEZ CHAU", "votos": 0, "color": "#b86cff", "imagen": "fotos/lopez_chau.png"},
+
+  "luna": {"nombre": "JOSÉ LUNA GÁLVEZ", "votos": 0, "color": "#ff4500", "imagen": "fotos/luna.png"},
+  "jose luna": {"nombre": "JOSÉ LUNA GÁLVEZ", "votos": 0, "color": "#ff4500", "imagen": "fotos/luna.png"},
+  "luna galvez": {"nombre": "JOSÉ LUNA GÁLVEZ", "votos": 0, "color": "#ff4500", "imagen": "fotos/luna.png"},
+
+  "roberto sanchez": {"nombre": "ROBERTO SÁNCHEZ", "votos": 0, "color": "#26d65c", "imagen": "fotos/sanchez.png"},
+  "sanchez": {"nombre": "ROBERTO SÁNCHEZ", "votos": 0, "color": "#26d65c", "imagen": "fotos/sanchez.png"},
+
+  "jaico": {"nombre": "CARLOS JAICO", "votos": 0, "color": "#20b2aa", "imagen": "fotos/jaico.png"},
+  "carlos jaico": {"nombre": "CARLOS JAICO", "votos": 0, "color": "#20b2aa", "imagen": "fotos/jaico.png"},
+
+  "olivera": {"nombre": "FERNANDO OLIVERA", "votos": 0, "color": "#ff4a4a", "imagen": "fotos/olivera.png"},
+  "fernando olivera": {"nombre": "FERNANDO OLIVERA", "votos": 0, "color": "#ff4a4a", "imagen": "fotos/olivera.png"},
+
+  "charlie": {"nombre": "CHARLIE CARRASCO", "votos": 0, "color": "#ff6347", "imagen": "fotos/charlie.png"},
+  "charlie carrasco": {"nombre": "CHARLIE CARRASCO", "votos": 0, "color": "#ff6347", "imagen": "fotos/charlie.png"},
+
+  "williams": {"nombre": "JOSÉ WILLIAMS", "votos": 0, "color": "#4169e1", "imagen": "fotos/williams.png"},
+  "jose williams": {"nombre": "JOSÉ WILLIAMS", "votos": 0, "color": "#4169e1", "imagen": "fotos/williams.png"},
+
+  "lescano": {"nombre": "YONHY LESCANO", "votos": 0, "color": "#32cd32", "imagen": "fotos/lescano.png"},
+  "yonhy lescano": {"nombre": "YONHY LESCANO", "votos": 0, "color": "#32cd32", "imagen": "fotos/lescano.png"},
+
+  "alvaro paz": {"nombre": "ÁLVARO PAZ DE LA BARRA", "votos": 0, "color": "#daa520", "imagen": "fotos/alvaro.png"},
+  "paz de la barra": {"nombre": "ÁLVARO PAZ DE LA BARRA", "votos": 0, "color": "#daa520", "imagen": "fotos/alvaro.png"},
+
+  "fiorella": {"nombre": "FIORELLA MOLINELLI", "votos": 0, "color": "#da70d6", "imagen": "fotos/fiorella.png"},
+  "molinelli": {"nombre": "FIORELLA MOLINELLI", "votos": 0, "color": "#da70d6", "imagen": "fotos/fiorella.png"},
+
+  "grozo": {"nombre": "WOLFGANG GROZO", "votos": 0, "color": "#00cfff", "imagen": "fotos/grozo.png"},
+  "wolfgang grozo": {"nombre": "WOLFGANG GROZO", "votos": 0, "color": "#00cfff", "imagen": "fotos/grozo.png"},
+
+  "carlos alvarez": {"nombre": "CARLOS ÁLVAREZ", "votos": 0, "color": "#ff1493", "imagen": "fotos/alvarez.png"},
+  "alvarez": {"nombre": "CARLOS ÁLVAREZ", "votos": 0, "color": "#ff1493", "imagen": "fotos/alvarez.png"},
+
+  "lopez aliaga": {"nombre": "RAFAEL LÓPEZ ALIAGA", "votos": 0, "color": "#9400d3", "imagen": "fotos/Rafael.png"},
+  "rafael": {"nombre": "RAFAEL LÓPEZ ALIAGA", "votos": 0, "color": "#9400d3", "imagen": "fotos/Rafael.png"},
+  "rafael lopez aliaga": {"nombre": "RAFAEL LÓPEZ ALIAGA", "votos": 0, "color": "#9400d3", "imagen": "fotos/Rafael.png"},
+
+  "vizcarra": {"nombre": "MARIO VIZCARRA", "votos": 0, "color": "#1e90ff", "imagen": "fotos/vizcarra.png"},
+  "mario vizcarra": {"nombre": "MARIO VIZCARRA", "votos": 0, "color": "#1e90ff", "imagen": "fotos/vizcarra.png"},
+
+  "marisol": {"nombre": "MARISOL PÉREZ TELLO", "votos": 0, "color": "#ff7f50", "imagen": "fotos/marisol.png"},
+  "marisol perez": {"nombre": "MARISOL PÉREZ TELLO", "votos": 0, "color": "#ff7f50", "imagen": "fotos/marisol.png"},
+
+  "cerron": {"nombre": "VLADIMIR CERRÓN", "votos": 0, "color": "#dc143c", "imagen": "fotos/cerron.png"},
+  "vladimir cerron": {"nombre": "VLADIMIR CERRÓN", "votos": 0, "color": "#dc143c", "imagen": "fotos/cerron.png"},
+
+  "belaunde": {"nombre": "RAFAEL BELAÚNDE", "votos": 0, "color": "#8fbc8f", "imagen": "fotos/belaunde.png"},
+  "rafael belaunde": {"nombre": "RAFAEL BELAÚNDE", "votos": 0, "color": "#8fbc8f", "imagen": "fotos/belaunde.png"},
+
+  "belmont": {"nombre": "RICARDO BELMONT", "votos": 0, "color": "#cd853f", "imagen": "fotos/belmont.png"},
+  "ricardo belmont": {"nombre": "RICARDO BELMONT", "votos": 0, "color": "#cd853f", "imagen": "fotos/belmont.png"},
+
+  "diez canseco": {"nombre": "FRANCISCO DIEZ-CANSECO", "votos": 0, "color": "#708090", "imagen": "fotos/diez.png"},
+  "francisco diez": {"nombre": "FRANCISCO DIEZ-CANSECO", "votos": 0, "color": "#708090", "imagen": "fotos/diez.png"},
+
+  "espa": {"nombre": "CARLOS ESPÁ", "votos": 0, "color": "#2ed0ff", "imagen": "fotos/carlos.png"},
+  "carlos espa": {"nombre": "CARLOS ESPÁ", "votos": 0, "color": "#2ed0ff", "imagen": "fotos/carlos.png"},
+
+  "becerra": {"nombre": "NAPOLEÓN BECERRA", "votos": 0, "color": "#6b8e23", "imagen": "fotos/becerra.png"},
+  "napoleon becerra": {"nombre": "NAPOLEÓN BECERRA", "votos": 0, "color": "#6b8e23", "imagen": "fotos/becerra.png"},
+
+  "paul jaimes": {"nombre": "PAUL JAIMES", "votos": 0, "color": "#b8860b", "imagen": "fotos/jaimes.png"},
+  "jaimes": {"nombre": "PAUL JAIMES", "votos": 0, "color": "#b8860b", "imagen": "fotos/jaimes.png"},
+
+  "forsyth": {"nombre": "GEORGE FORSYTH", "votos": 0, "color": "#4682b4", "imagen": "fotos/forsyth.png"},
+  "george forsyth": {"nombre": "GEORGE FORSYTH", "votos": 0, "color": "#4682b4", "imagen": "fotos/forsyth.png"},
+
+  "mesias": {"nombre": "MESÍAS GUEVARA", "votos": 0, "color": "#228b22", "imagen": "fotos/mesias.png"},
+  "mesias guevara": {"nombre": "MESÍAS GUEVARA", "votos": 0, "color": "#228b22", "imagen": "fotos/mesias.png"},
+
+  "alex gonzales": {"nombre": "ALEX GONZÁLEZ", "votos": 0, "color": "#ff8c69", "imagen": "fotos/gonzales.png"},
+  "gonzales": {"nombre": "ALEX GONZÁLEZ", "votos": 0, "color": "#ff8c69", "imagen": "fotos/gonzales.png"},
+
+  "chiabra": {"nombre": "ROBERTO CHIABRA", "votos": 0, "color": "#8b4513", "imagen": "fotos/chiabra.png"},
+  "roberto chiabra": {"nombre": "ROBERTO CHIABRA", "votos": 0, "color": "#8b4513", "imagen": "fotos/chiabra.png"},
+
+  "antonio ortiz": {"nombre": "ANTONIO ORTIZ", "votos": 0, "color": "#2f4f4f", "imagen": "fotos/ortiz.png"},
+  "ortiz": {"nombre": "ANTONIO ORTIZ", "votos": 0, "color": "#2f4f4f", "imagen": "fotos/ortiz.png"},
+
+  "atencio": {"nombre": "RONALD ATENCIO", "votos": 0, "color": "#9932cc", "imagen": "fotos/atencio.png"},
+  "ronald atencio": {"nombre": "RONALD ATENCIO", "votos": 0, "color": "#9932cc", "imagen": "fotos/atencio.png"},
+
+  "pitter": {"nombre": "PITTER VALDERRAMA", "votos": 0, "color": "#c71585", "imagen": "fotos/valderrama.png"},
+  "pitter valderrama": {"nombre": "PITTER VALDERRAMA", "votos": 0, "color": "#c71585", "imagen": "fotos/valderrama.png"},
+
+  "chirinos": {"nombre": "WALTER CHIRINOS", "votos": 0, "color": "#556b2f", "imagen": "fotos/chirinos.png"},
+  "walter chirinos": {"nombre": "WALTER CHIRINOS", "votos": 0, "color": "#556b2f", "imagen": "fotos/chirinos.png"},
+
+  "masse": {"nombre": "ARMANDO MASSÉ", "votos": 0, "color": "#8b0000", "imagen": "fotos/masse.png"},
+  "armando masse": {"nombre": "ARMANDO MASSÉ", "votos": 0, "color": "#8b0000", "imagen": "fotos/masse.png"}
+}
